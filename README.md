@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Matia
 
-<!--
-**lenskijmatia/lenskijmatia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Artificial Intelligence student at the University of Southern Denmark (SDU) in Vejle. I like learning by building things people actually use.
 
-Here are some ideas to get you started:
+- Won Best Technical Execution at Techathon Jelling 2026 with team 6ixpack. I built the computer-vision sound guide that lets blind visitors play our museum game: Bindrune
+-	Currently building a Naive Bayes spam filter from scratch in Python
+-	Coming up: the Drone Defence hackathon and a project for a startup
+-	Chairperson of Student Association Vejle, where I love organising events for students
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools I use:
+
+Python · Git & GitHub · Unit testing · AI-assisted development
+
+Languages:
+
+Italian · Russian · English (C1) · Spanish (A2) · Danish (learning)
+
+Contact:
+
+LinkedIn · lenskij.matia@gmail.com
